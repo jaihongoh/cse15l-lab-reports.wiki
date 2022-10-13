@@ -86,7 +86,7 @@ class SearchEngine {
 # Part2
 ## ArrayExamples.java
 ### The failure-inducing input
-* averageWithoutLowest([5.3, 2.7, 1.4, 1.4])
+* averageWithoutLowest({5.3, 2.7, 1.4, 1.4})
 ### The symptom
 * expected: (5.3+2.7+1.4)/3
 * actual: (5.3+2.7)/3
@@ -99,3 +99,15 @@ class SearchEngine {
 ```
 * To leave out the lowest number, compare 'num' to 'lowest'.
 * Two repeated lowest numbers gets removed from the sum.
+## ListExamples.java
+### The failure-inducing input
+* filter({"apple", "banana", "kiwi", "ant"}, 'StringChecker which filters words starting with "a"')
+### The symptom
+* expected: {"apple", "ant"}
+* actual: {"ant", "apple"}
+### The bug
+```
+result.add(0, s);
+```
+* this method inserts 's' at the first position in this list.
+* second word comes to the first index 
