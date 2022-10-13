@@ -63,9 +63,9 @@ class SearchEngine {
 }
 ```
 
-## case1
+## /add
 
 
-## case2
+## we have 3 words
 
-## case3
+## /search
