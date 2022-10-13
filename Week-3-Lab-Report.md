@@ -82,3 +82,20 @@ class SearchEngine {
 * words == {“anewstringtoadd”, “pineapple”, “apple”}
 * ret == “ pineapple apple”
 * if no search word is found, return "nothing"
+
+# Part2
+## ArrayExamples.java
+### The failure-inducing input
+* averageWithoutLowest([5.3, 2.7, 1.4, 1.4])
+### The symptom
+* expected: (5.3+2.7+1.4)/3
+* actual: (5.3+2.7)/3
+### The bug
+```
+    double sum = 0;
+    for(double num: arr) {
+      if(num != lowest) { sum += num; }
+    }
+```
+* To leave out the lowest number, compare 'num' to 'lowest'.
+* Two repeated lowest numbers gets removed from the sum.
