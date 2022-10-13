@@ -99,6 +99,14 @@ class SearchEngine {
 ```
 * To leave out the lowest number, compare 'num' to 'lowest'.
 * Two repeated lowest numbers gets removed from the sum.
+* fix: 
+```
+    double sum = 0;
+    for(double num: arr) {
+      sum += num;
+    }
+    sum -= lowest;
+```
 ## ListExamples.java
 ### The failure-inducing input
 * filter({"apple", "banana", "kiwi", "ant"}, 'StringChecker which filters words starting with "a"')
@@ -111,3 +119,7 @@ result.add(0, s);
 ```
 * this method inserts 's' at the first position in this list.
 * second word comes to the first index 
+* fix:
+```
+result.add(s);
+```
