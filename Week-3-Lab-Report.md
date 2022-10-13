@@ -66,19 +66,19 @@ class SearchEngine {
 ## /add
 [[https://github.com/jaihongoh/cse15l-lab-reports/blob/main/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202022-10-14%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%2012.04.32.png]]
 
-call handleRequest(“/add?s=anewstringtoadd”)
-words == {“anewstringtoadd”}## we have 3 words
+* call handleRequest(“/add?s=anewstringtoadd”)
+* words == {“anewstringtoadd”}
 
 ## after add 3 words
 [[https://github.com/jaihongoh/cse15l-lab-reports/blob/main/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202022-10-14%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%2012.06.44.png]]
 
-call handleRequest(“/“)
-words == {“anewstringtoadd”, “pineapple”, “apple”}
+* call handleRequest(“/“)
+* words == {“anewstringtoadd”, “pineapple”, “apple”}
 
 ## /search
 [[https://github.com/jaihongoh/cse15l-lab-reports/blob/main/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202022-10-14%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%2012.07.13.png]]
 
-call handleRequest(“search?s=app”)
-words == {“anewstringtoadd”, “pineapple”, “apple”}
-ret == “ pineapple apple”
-if no search word is found, return "nothing"
+* call handleRequest(“search?s=app”)
+* words == {“anewstringtoadd”, “pineapple”, “apple”}
+* ret == “ pineapple apple”
+* if no search word is found, return "nothing"
